@@ -22,6 +22,11 @@
     "vite": "^8.3.5"
   },
   "pnpm": {
-    "onlyBuiltDependencies": ["esbuild"]
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  },
+  "dependencies": {
+    "posthog-js": "^1.458.9"
   }
 }
